@@ -1,4 +1,4 @@
-# patent-free-ideas
+# Patent Free Ideas
 
 Public disclosures (defensive publications) of potentially patentable ideas to establish prior art and keep them in the public domain.
 
