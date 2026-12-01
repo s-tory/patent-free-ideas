@@ -30,7 +30,7 @@ The spread of generative AI has made power, cooling water, and land the limiting
 
 ## Problems addressed
 
-In vacuum, convection and conduction to the environment do not work. Heat can be rejected only by radiation, following the Stefan–Boltzmann law (P = εσA(T⁴ − T_env⁴)). At allowable semiconductor temperatures (roughly 60–80 °C) the radiative flux is low, and in LEO, with Earth infrared and albedo loading, the practical ceiling is about 400–500 W/m². Concentrating high-power-density chips in one place therefore causes:
+In vacuum, convection and conduction to the environment do not work. Heat can be rejected only by radiation, following the Stefan–Boltzmann law (P = εσA(T⁴ − T_env⁴)). At allowable semiconductor temperatures (roughly 60–80 °C) the radiative flux is low, and in LEO, with Earth infrared and albedo loading, the practical ceiling is about 400–500 W/m² (estimate. Derivation: one-sided emission at 70 °C (343 K) with emissivity 0.85 is σT⁴×ε ≈ 670 W/m²; a surface facing Earth absorbs Earth infrared (about 240 W/m²) and albedo, removing roughly 200 W/m². Not a measurement). Concentrating high-power-density chips in one place therefore causes:
 
 1. **Heat-transport mass**: liquid loops, pumps, and heat spreaders that carry heat to the far end of the radiator are heavy and raise launch cost. The temperature gradient along the transport path lowers the radiator-tip temperature, and the T⁴ law makes efficiency drop sharply.
 2. **Single point of failure**: a single micrometeoroid or debris puncture in the large-area coolant plumbing leaks coolant and disables the whole cooling system.
