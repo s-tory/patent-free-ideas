@@ -3,7 +3,7 @@
 - **编号**：0001
 - **公开日**：2026-12-01
 - **构思日**：2026-11-30
-- **领域**：信箱（IPC A47G 29/12）/ 邮件收寄与投递业务的运营方法
+- **领域**：信箱（IPC A47G 29/12，特别是 29/121 信号装置）/ 邮件收寄与投递业务的运营方法
 - **许可**：[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（公有领域）
 - **English**：[en.md](./en.md) / **日本語**：[jp.md](./jp.md)
 
@@ -40,9 +40,9 @@
 | 现有技术 | 内容 | 与本公开的区别 |
 | :--- | :--- | :--- |
 | [美国 Joroleman 型信箱（1915 年）](https://99percentinvisible.org/article/open-source-icon-rural-americas-classic-metal-mailbox-with-flag-design/) | 立在路边杆上的箱子和红旗，不受专利限制而普及 | 以投递员从车上打开箱子为前提，无法直接用于日本上锁的信箱或门上投信口 |
-| [US795239（1905 年）](https://patents.google.com/patent/US795239) | 与箱盖联动、保持旗竖立的机构 | 仅为旗的保持机构，不涉及收寄方法 |
+| [US795239（1905 年）](https://patents.google.com/patent/US795239) | 打开箱盖时旗自动升起，并保持升起直到取出邮件的人用手放下的机构 | 与箱盖联动的自动升旗本身已公知（包括本公开 V3 的前半部分）。不涉及日本式分体寄件箱、只由投递员放下的约定以及收寄方法 |
 | [US2905378](https://patents.google.com/patent/US2905378) | 告知住户已投递的辅助旗 | 信息方向相反（投递员→住户） |
-| [US4805834（1989 年）](https://uspto.report/patent/grant/4805834) | 投递时开合箱盖自动升旗 | 信息方向相反，不是寄件通知 |
+| [US4805834（1989 年）](https://patents.google.com/patent/US4805834) | 投递时开合箱盖自动升旗 | 信息方向相反，不是寄件通知 |
 | [日本邮政物联网邮筒研究（2023 年）](https://www.soumu.go.jp/main_content/000893689.pdf) | 在邮筒上加装传感器或摄像头以可视化投寄情况 | 需要电源和通信，寄件地点仍是邮筒 |
 | [家用物联网信箱](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html) | 检测投递并通知住户手机 | 收件侧通知，不用于收寄 |
 
@@ -103,7 +103,7 @@
 
 **V2. 上锁方式**：(a) 用投递员的钥匙上锁，(b) 不上锁，(c) 密码锁或通用钥匙，(d) 投入物落入下层、从上方无法取出的落入式结构。均包含在内。
 
-**V3. 投入、取件与旗的机械联动**：推开投入口 21 的翻板时，通过连杆机构自动升起旗 10。打开取出门 22 或转动锁 23 时，旗 10 自动放下。消除住户忘记升旗和投递员忘记放旗的情况。即使他人只用手放下旗，只要不开门箱内物品仍在，配合确认窗 24 可防止误认。
+**V3. 投入、取件与旗的机械联动**：推开投入口 21 的翻板时，通过连杆机构自动升起旗 10（打开箱盖即升旗的机构本身已由 US795239 公知）。打开取出门 22 或转动锁 23 时，旗 10 自动放下。消除住户忘记升旗和投递员忘记放旗的情况。即使他人只用手放下旗，只要不开门箱内物品仍在，配合确认窗 24 可防止误认。
 
 **V4. 2 比特以上的显示**：用第 2 面旗（不同颜色或形状）表示“包裹揽收”“购买邮票或明信片”“请上门问候、看护”等其他请求。也可用旋转色板显示 3 种以上状态。
 
@@ -202,7 +202,7 @@
 - [Smithsonian National Postal Museum: From Curiosity to Necessity](https://postalmuseum.si.edu/exhibition/bringing-the-world-home/from-curiosity-to-necessity)
 - [US795239A Mail-box signal](https://patents.google.com/patent/US795239)
 - [US2905378A Rural mailbox signal](https://patents.google.com/patent/US2905378)
-- [US4805834 Mailbox signal flag](https://uspto.report/patent/grant/4805834)
+- [US4805834 Mailbox signal flag](https://patents.google.com/patent/US4805834)
 - [INTERNET Watch：物联网信箱套件（日文）](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html)
 
 ## 许可

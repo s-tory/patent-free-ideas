@@ -3,7 +3,7 @@
 - **ID**: 0001
 - **Published**: 2026-12-01
 - **Conceived**: 2026-11-30
-- **Fields**: Mailboxes (IPC A47G 29/12) / operating methods for postal collection and delivery
+- **Fields**: Mailboxes (IPC A47G 29/12, especially 29/121 signalling devices) / operating methods for postal collection and delivery
 - **License**: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) (public domain)
 - **日本語**: [jp.md](./jp.md) / **简体中文**: [cn.md](./cn.md)
 
@@ -40,9 +40,9 @@ Signalling outgoing mail with a flag has been public in the United States for ov
 | Prior art | Content | Difference from this publication |
 | :--- | :--- | :--- |
 | [US Joroleman mailbox (1915)](https://99percentinvisible.org/article/open-source-icon-rural-americas-classic-metal-mailbox-with-flag-design/) | Roadside box on a post with a red flag, spread without patent restrictions | Assumes the carrier opens the box from the vehicle. Does not fit Japan's locked mailboxes or door slots |
-| [US795239 (1905)](https://patents.google.com/patent/US795239) | Mechanism holding the flag up, linked to the lid | Flag-holding mechanism only. No collection method |
+| [US795239 (1905)](https://patents.google.com/patent/US795239) | Opening the lid raises the flag automatically, and it stays up until the person who takes out the mail lowers it by hand | Automatic flag raising linked to the lid is itself known (including the first half of V3 here). Does not cover a separate Japanese-style outgoing box, a carrier-only lowering rule, or a collection method |
 | [US2905378](https://patents.google.com/patent/US2905378) | Auxiliary flag telling the resident that mail was delivered | Opposite direction (carrier to resident) |
-| [US4805834 (1989)](https://uspto.report/patent/grant/4805834) | Flag raised automatically by opening the lid on delivery | Opposite direction. Not an outgoing-mail signal |
+| [US4805834 (1989)](https://patents.google.com/patent/US4805834) | Flag raised automatically by opening the lid on delivery | Opposite direction. Not an outgoing-mail signal |
 | [Japan Post IoT postbox study (2023)](https://www.soumu.go.jp/main_content/000893689.pdf) | Sensors or cameras on postboxes to see posting status | Needs power and network. The posting point is still the postbox |
 | [Home IoT mailboxes](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html) | Detect delivered mail and notify the resident's phone | Notification on the receiving side. Not used for collection |
 
@@ -106,7 +106,7 @@ One shared outgoing box near the entrance or bank of mailboxes, with a single fl
 (a) locked with the carrier's key, (b) unlocked, (c) combination or common key, (d) a drop chute where inserted items fall into a lower chamber that cannot be reached from above. All are included.
 
 **V3. Mechanical linkage between insertion, collection, and flag**
-Pushing open the flap of slot 21 raises flag 10 automatically through a linkage. Opening door 22 or turning lock 23 lowers flag 10 automatically. This removes forgotten raising by the resident and forgotten lowering by the carrier. If a third party lowers only the flag by hand, the contents stay in the box until the door is opened, so together with window 24 misunderstandings are avoided.
+Pushing open the flap of slot 21 raises flag 10 automatically through a linkage (a flag raised by opening the lid is itself known from US795239). Opening door 22 or turning lock 23 lowers flag 10 automatically. This removes forgotten raising by the resident and forgotten lowering by the carrier. If a third party lowers only the flag by hand, the contents stay in the box until the door is opened, so together with window 24 misunderstandings are avoided.
 
 **V4. Two or more bits**
 A second flag (different color or shape) signals another request, such as "parcel pickup", "please bring stamps or postcards to buy", or "please check in on me". A rotating color plate may show three or more states.
@@ -212,7 +212,7 @@ What remains is regulatory and operational, not technical.
 - [Smithsonian National Postal Museum: From Curiosity to Necessity](https://postalmuseum.si.edu/exhibition/bringing-the-world-home/from-curiosity-to-necessity)
 - [US795239A Mail-box signal](https://patents.google.com/patent/US795239)
 - [US2905378A Rural mailbox signal](https://patents.google.com/patent/US2905378)
-- [US4805834 Mailbox signal flag](https://uspto.report/patent/grant/4805834)
+- [US4805834 Mailbox signal flag](https://patents.google.com/patent/US4805834)
 - [INTERNET Watch: IoT mailbox kit (Japanese)](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html)
 
 ## License

@@ -3,7 +3,7 @@
 - **ID**: 0001
 - **公開日**: 2026-12-01
 - **着想日**: 2026-11-30
-- **分野**: 郵便受箱（IPC A47G 29/12）/ 郵便物の取集・配達業務の運用方法
+- **分野**: 郵便受箱（IPC A47G 29/12、特に 29/121 信号装置）/ 郵便物の取集・配達業務の運用方法
 - **ライセンス**: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（パブリックドメイン）
 - **English**: [en.md](./en.md) / **简体中文**: [cn.md](./cn.md)
 
@@ -40,9 +40,9 @@
 | 先行技術 | 内容 | 本公開との差分 |
 | :--- | :--- | :--- |
 | [米国 Joroleman 型郵便受け（1915 年）](https://99percentinvisible.org/article/open-source-icon-rural-americas-classic-metal-mailbox-with-flag-design/) | 道路際のポールに立つ箱と赤い旗。特許の制約なしで普及 | 配達員が車から箱を開ける前提。日本の施錠された郵便受けやドア投入口にはそのまま使えない |
-| [US795239（1905 年）](https://patents.google.com/patent/US795239) | 蓋に連動して旗を立てたまま保持する機構 | 旗の保持機構のみ。取集方法は扱わない |
+| [US795239（1905 年）](https://patents.google.com/patent/US795239) | 蓋を開けると旗が自動で上がり、中身を取り出した人が手で下げるまで上がったままになる機構 | 投入と旗の自動連動そのものは公知（本公開の V3 の前半を含む）。日本型の別体差出し箱、配達員側だけが下げる取り決め、取集方法は扱わない |
 | [US2905378](https://patents.google.com/patent/US2905378) | 配達があったことを住人に知らせる補助旗 | 情報の向きが逆（配達員→住人） |
-| [US4805834（1989 年）](https://uspto.report/patent/grant/4805834) | 配達時の蓋の開閉で自動的に旗が立つ | 情報の向きが逆。差出しの通知ではない |
+| [US4805834（1989 年）](https://patents.google.com/patent/US4805834) | 配達時の蓋の開閉で自動的に旗が立つ | 情報の向きが逆。差出しの通知ではない |
 | [日本郵便 IoT ポスト検討（2023 年）](https://www.soumu.go.jp/main_content/000893689.pdf) | ポストにセンサーやカメラを付けて差出し状況を可視化 | 電源・通信が必要。差出し地点はポストのまま |
 | [家庭用 IoT 郵便受け](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html) | 投函を検知して住人のスマホに通知 | 受け取り側の通知。取集には使わない |
 
@@ -106,7 +106,7 @@
 (a) 配達員の鍵で施錠、(b) 無施錠、(c) ダイヤル錠・共通鍵、(d) 投入された郵便物が下段に落ちて上からは取り出せない落とし込み構造。いずれも本公開に含む。
 
 **V3. 投入・回収と旗の機械的連動**
-投入口 21 のフラップを押し開けると、リンク機構で旗 10 が自動的に上がる。取出し扉 22 を開ける、または錠 23 を回すと旗 10 が自動的に下がる。住人の上げ忘れと配達員の下げ忘れをなくし、他人が手で旗だけを下げても扉を開けない限り箱の中身は残るので、確認窓 24 と合わせて誤認を防ぐ。
+投入口 21 のフラップを押し開けると、リンク機構で旗 10 が自動的に上がる（蓋を開けると旗が上がる機構自体は US795239 で公知）。取出し扉 22 を開ける、または錠 23 を回すと旗 10 が自動的に下がる。住人の上げ忘れと配達員の下げ忘れをなくし、他人が手で旗だけを下げても扉を開けない限り箱の中身は残るので、確認窓 24 と合わせて誤認を防ぐ。
 
 **V4. 2 ビット以上の表示**
 2 本目の旗（別の色・形）で「小包の集荷依頼」「切手・はがきの購入依頼」「声かけ・見守りの依頼」など別の要求を示す。回転式の色板で 3 状態以上を示してもよい。
@@ -212,7 +212,7 @@
 - [Smithsonian National Postal Museum: From Curiosity to Necessity](https://postalmuseum.si.edu/exhibition/bringing-the-world-home/from-curiosity-to-necessity)
 - [US795239A Mail-box signal](https://patents.google.com/patent/US795239)
 - [US2905378A Rural mailbox signal](https://patents.google.com/patent/US2905378)
-- [US4805834 Mailbox signal flag](https://uspto.report/patent/grant/4805834)
+- [US4805834 Mailbox signal flag](https://patents.google.com/patent/US4805834)
 - [INTERNET Watch：IoT 郵便受けキット](https://internet.watch.impress.co.jp/docs/yajiuma/1452617.html)
 
 ## ライセンス
