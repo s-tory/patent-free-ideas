@@ -1,0 +1,28 @@
+{
+  "title": "Patent Free Ideas: defensive publications (CC0)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>Defensive publications of potentially patentable ideas, released to establish prior art and keep them in the public domain. Each idea is in <code>ideas/NNNN_&lt;summary&gt;/</code> with English (en.md), Japanese (jp.md) and Simplified Chinese (cn.md) versions and a representative drawing (figure.svg).</p><p>特許になりそうなアイデアを先回りで公知化（防衛的公開）し、パブリックドメインとして残すためのリポジトリ。</p>",
+  "creators": [
+    {
+      "name": "s-tory"
+    }
+  ],
+  "license": "cc-zero",
+  "access_right": "open",
+  "keywords": [
+    "defensive publication",
+    "prior art",
+    "public domain",
+    "CC0",
+    "防衛的公開",
+    "公知化"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/s-tory/patent-free-ideas",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
