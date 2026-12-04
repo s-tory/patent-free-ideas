@@ -2,7 +2,7 @@
   "title": "Patent Free Ideas: defensive publications (CC0)",
   "upload_type": "publication",
   "publication_type": "technicalnote",
-  "description": "<p>Defensive publications of potentially patentable ideas, released to establish prior art and keep them in the public domain under CC0 1.0. Each idea is in <code>ideas/NNNN_&lt;summary&gt;/</code> with English (en.md), Japanese (jp.md) and Simplified Chinese (cn.md) versions and a representative drawing (figure.svg). Examiners and applicants may cite every configuration, method and variant as prior art.</p><p>特許になりそうなアイデアを先回りで公知化（防衛的公開）し、CC0 でパブリックドメインとして残すためのリポジトリ。各アイデアは英語・日本語・簡体中文と代表図つき。</p><p>将可能获得专利的构思以防御性公开方式提前公开，使其成为现有技术，并以 CC0 贡献至公有领域。每项构思均附英文、日文、简体中文版本及代表图。</p><h3>Disclosures / 公開アイデア / 公开构思</h3><ul><li><b>0000 — Distributed orbital compute satellite &amp; migratory computing</b> (分散型宇宙演算衛星・渡り鳥コンピューティング / 分布式在轨计算卫星与候鸟式计算): flat-panel space data-center satellites with a solar layer and a radiator separated by insulation, compute dies tiled across the whole radiator for passive radiative cooling with no liquid loop, a co-packaged-optics 2D mesh/torus between dies, and battery-less operation in which the compute context (e.g., KV cache) is handed over inter-satellite optical links to a sunlit satellite before eclipse. Also: radiator fins with view-factor spacing, mesh fault rerouting, hinge-less formation flying, power/radiator/compute tiles, continuous state replication, dawn-dusk SSO.</li><li><b>0001 — Flag-type outgoing-mail signal device for homes and pickup along the delivery route</b> (住宅向け旗式郵便差出し通知装置と配達経路上での取集方法 / 面向住宅的旗式寄件通知装置及沿投递路线的收寄方法): a small outgoing-mail box with a bistable, unpowered flag at each house (resident raises, carrier lowers), read by the carrier while already on the delivery round, to replace or reduce collection rounds of rarely used street postboxes in depopulated areas. Also: slot/door-linked automatic flag, apartment version, second flag for parcel pickup or check-in requests, battery-free RFID or vehicle-camera reading, non-postal collectors.</li></ul>",
+  "description": "<p>Defensive publications of potentially patentable ideas, released to establish prior art and keep them in the public domain under CC0 1.0. Each idea is in <code>ideas/NNNN_&lt;summary&gt;/</code> with Japanese (README.md), English (README_EN.md) and Simplified Chinese (README_CN.md) versions and a representative drawing (figure.svg). Examiners and applicants may cite every configuration, method and variant as prior art.</p><p>特許になりそうなアイデアを先回りで公知化（防衛的公開）し、CC0 でパブリックドメインとして残すためのリポジトリ。各アイデアは英語・日本語・簡体中文と代表図つき。</p><p>将可能获得专利的构思以防御性公开方式提前公开，使其成为现有技术，并以 CC0 贡献至公有领域。每项构思均附英文、日文、简体中文版本及代表图。</p><h3>Disclosures / 公開アイデア / 公开构思</h3><ul><li><b>0000 — Distributed orbital compute satellite &amp; migratory computing</b> (分散型宇宙演算衛星・渡り鳥コンピューティング / 分布式在轨计算卫星与候鸟式计算): flat-panel space data-center satellites with a solar layer and a radiator separated by insulation, compute dies tiled across the whole radiator for passive radiative cooling with no liquid loop, a co-packaged-optics 2D mesh/torus between dies, and battery-less operation in which the compute context (e.g., KV cache) is handed over inter-satellite optical links to a sunlit satellite before eclipse. Also: radiator fins with view-factor spacing, mesh fault rerouting, hinge-less formation flying, power/radiator/compute tiles, continuous state replication, dawn-dusk SSO.</li><li><b>0001 — Flag-type outgoing-mail signal device for homes and pickup along the delivery route</b> (住宅向け旗式郵便差出し通知装置と配達経路上での取集方法 / 面向住宅的旗式寄件通知装置及沿投递路线的收寄方法): a small outgoing-mail box with a bistable, unpowered flag at each house (resident raises, carrier lowers), read by the carrier while already on the delivery round, to replace or reduce collection rounds of rarely used street postboxes in depopulated areas. Also: slot/door-linked automatic flag, apartment version, second flag for parcel pickup or check-in requests, battery-free RFID or vehicle-camera reading, non-postal collectors.</li><li><b>0002 — Cerebellum-like learning device of spiking neurons and MRAM, trained by error diffusion (ED)</b> (誤差拡散（ED）法で学習する、スパイキングニューロンと MRAM による小脳型学習装置 / 以误差扩散（ED）法学习的、由脉冲神经元与 MRAM 构成的小脑型学习装置): Isamu Kaneko's 1999 Error Diffusion learning (excitatory/inhibitory pairs, output error split into d+ and d− and broadcast to all layers) implemented on magnetic tunnel junction crossbars with stochastic spiking neurons, with no transposed-weight backward path. Two error lines wired by presynaptic row type; weight signs fixed by same-type/different-type summing lines so cells hold only positive conductance; set-only stochastic writes on coincidence of error pulse, presynaptic spike and postsynaptic factor; MTJ thermal relaxation as decay balancing ED's monotonic weight growth; activation derivative estimated from toggles of a stochastic (p-bit) neuron, P=2p(1−p); one error-line pair per cerebellar microzone for adaptive robot motor control. Also: fixed or physical-reservoir expansion layer, multi-MTJ cells, STT/SOT/VCMA, LIF threshold-band derivative, eligibility traces, digital implementation.</li></ul>",
   "creators": [
     {
       "name": "s-tory"
@@ -53,7 +53,35 @@
     "邮筒",
     "信箱",
     "收寄",
-    "投递路线"
+    "投递路线",
+    "error diffusion learning",
+    "ED method",
+    "Isamu Kaneko",
+    "spiking neural network",
+    "neuromorphic",
+    "magnetic tunnel junction",
+    "MRAM",
+    "stochastic synapse",
+    "p-bit",
+    "three-factor learning",
+    "global error broadcast",
+    "cerebellum",
+    "climbing fiber",
+    "adaptive motor control",
+    "誤差拡散学習法",
+    "ED法",
+    "金子勇",
+    "スパイキングニューラルネットワーク",
+    "ニューロモルフィック",
+    "磁気トンネル接合",
+    "小脳",
+    "登上線維",
+    "误差扩散学习",
+    "脉冲神经网络",
+    "神经形态",
+    "磁隧道结",
+    "小脑",
+    "攀缘纤维"
   ],
   "related_identifiers": [
     {
