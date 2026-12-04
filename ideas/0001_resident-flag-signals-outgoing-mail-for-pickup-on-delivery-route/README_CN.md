@@ -5,7 +5,7 @@
 - **构思日**：2026-11-30
 - **领域**：信箱（IPC A47G 29/12，特别是 29/121 信号装置）/ 邮件收寄与投递业务的运营方法
 - **许可**：[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（公有领域）
-- **English**：[en.md](./en.md) / **日本語**：[jp.md](./jp.md)
+- **English**：[README_EN.md](./README_EN.md) / **日本語**：[README.md](./README.md)
 
 > 本文件为防御性公开（defensive publication），目的是使以下技术构思成为公知的现有技术。任何人均可无需许可、无需署名地自由制造、销售、修改和使用。审查员和申请人可将本文记载的所有构成、方法和变形例作为现有技术引用。
 

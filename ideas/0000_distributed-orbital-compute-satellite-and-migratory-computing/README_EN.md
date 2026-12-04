@@ -5,7 +5,7 @@
 - **Conceived**: 2026-11-27
 - **Fields**: Space data centers / spacecraft thermal control / optical interconnects / distributed computing
 - **License**: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) (public domain)
-- **日本語**: [jp.md](./jp.md) / **简体中文**: [cn.md](./cn.md)
+- **日本語**: [README.md](./README.md) / **简体中文**: [README_CN.md](./README_CN.md)
 
 > This document is a defensive publication. Its purpose is to place the technical concepts below into the public domain as prior art. Anyone may implement, modify, and use them freely without permission or attribution.
 

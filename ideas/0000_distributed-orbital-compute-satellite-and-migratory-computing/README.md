@@ -5,7 +5,7 @@
 - **着想日**: 2026-11-27
 - **分野**: 宇宙データセンター / 衛星熱制御 / 光インターコネクト / 分散計算
 - **ライセンス**: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（パブリックドメイン）
-- **English**: [en.md](./en.md) / **简体中文**: [cn.md](./cn.md)
+- **English**: [README_EN.md](./README_EN.md) / **简体中文**: [README_CN.md](./README_CN.md)
 
 > 本文書は防衛的公開（defensive publication）として、以下の技術思想を公知とすることを目的とする。誰でも許諾・表示なしに自由に実施・改変・利用できる。
 

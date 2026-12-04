@@ -5,7 +5,7 @@
 - **着想日**: 2026-11-30
 - **分野**: 郵便受箱（IPC A47G 29/12、特に 29/121 信号装置）/ 郵便物の取集・配達業務の運用方法
 - **ライセンス**: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（パブリックドメイン）
-- **English**: [en.md](./en.md) / **简体中文**: [cn.md](./cn.md)
+- **English**: [README_EN.md](./README_EN.md) / **简体中文**: [README_CN.md](./README_CN.md)
 
 > 本文書は防衛的公開（defensive publication）として、以下の技術思想を公知とすることを目的とする。誰でも許諾・表示なしに自由に製造・販売・改変・利用できる。審査官・出願人は、本書に書いた構成・方法・変形例をすべて先行技術として引用してよい。
 

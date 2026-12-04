@@ -66,10 +66,10 @@
 ```
 ideas/
   NNNN_<英文一行要約をケバブケースで>/
-    en.md        英語
-    jp.md        日本語（ja.md ではなく jp.md）
-    cn.md        簡体中文
-    figure.svg   代表図
+    README.md      日本語（GitHub がフォルダを開いたときに表示する）
+    README_EN.md   英語
+    README_CN.md   簡体中文
+    figure.svg     代表図
 ```
 
 - 番号は **0000 始まり** の4桁連番。

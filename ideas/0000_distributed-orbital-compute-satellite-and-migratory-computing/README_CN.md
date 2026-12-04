@@ -5,7 +5,7 @@
 - **构思日**：2026-11-27
 - **领域**：太空数据中心 / 航天器热控 / 光互连 / 分布式计算
 - **许可**：[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)（公有领域）
-- **English**：[en.md](./en.md) / **日本語**：[jp.md](./jp.md)
+- **English**：[README_EN.md](./README_EN.md) / **日本語**：[README.md](./README.md)
 
 > 本文件为防御性公开（defensive publication），目的是使以下技术构思成为公知的现有技术。任何人均可无需许可、无需署名地自由实施、修改和使用。
 

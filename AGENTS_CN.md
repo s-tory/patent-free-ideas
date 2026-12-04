@@ -66,10 +66,10 @@
 ```
 ideas/
   NNNN_<英文一行摘要，kebab-case>/
-    en.md        英文
-    jp.md        日文（是 jp.md，不是 ja.md）
-    cn.md        简体中文
-    figure.svg   代表图
+    README.md      日文（GitHub 打开文件夹时显示）
+    README_EN.md   英文
+    README_CN.md   简体中文
+    figure.svg     代表图
 ```
 
 - 编号为四位数，**从 0000 开始**。

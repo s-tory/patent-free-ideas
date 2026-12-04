@@ -66,10 +66,10 @@ The principles say what not to write and what not to build. These say where to l
 ```
 ideas/
   NNNN_<one-line English summary in kebab-case>/
-    en.md        English
-    jp.md        Japanese (jp.md, not ja.md)
-    cn.md        Simplified Chinese
-    figure.svg   Representative drawing
+    README.md      Japanese (GitHub shows it when the folder is opened)
+    README_EN.md   English
+    README_CN.md   Simplified Chinese
+    figure.svg     Representative drawing
 ```
 
 - Numbers are four-digit and **start at 0000**.
