@@ -11,3 +11,9 @@ Public disclosures (defensive publications) of potentially patentable ideas to e
 - **Establish Prior Art**: Publish concrete technical concepts, architectures, and methods openly with verifiable timestamps.
 - **Keep Innovation Open**: Prevent exclusive patent lock-in on foundational or obvious-in-hindsight ideas.
 - **Zero Strings Attached**: Everything in this repository is dedicated to the public domain under **CC0 1.0 Universal**.
+
+## Why now / なぜ今
+
+Generative AI has sharply lowered the cost of drafting patent applications. Ideas that nobody used to bother filing can now be filed cheaply and locked up, so we publish them first.
+
+生成 AI の登場で特許出願のコストが激しく下がったため。以前なら誰も出願しなかったアイデアも、安く出願されて囲い込まれうる。だから先に公開する。
