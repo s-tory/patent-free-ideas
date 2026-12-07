@@ -8,7 +8,7 @@ When a patentable idea unrelated to the day job comes up, publish it right away 
 
 ## Principles
 
-The principles of this repository, borrowing words from Buddhism and from Anpanman. They are not decoration: they are rules about what to write and, more often, what not to write.
+The principles of this repository, borrowing words from Buddhism and from fiction such as Anpanman and HAL 9000. They are not decoration: they are rules about what to write and, more often, what not to write.
 
 ### Observations (what may be claimed)
 
@@ -33,6 +33,8 @@ If silence is the duty owed to what was not measured, results are the duty owed 
 ### When principles collide
 
 The principles collide, and nothing above ranks them. **When two principles disagree, do not invent a ranking. Write the collision down as it is and hand it back to a person.** Inventing a priority is the same failure as inventing a number: both fill a gap the measurement left, and both look settled the moment they are written. Handing it back does not have to mean choosing a winner; a third option that neither side proposed may come out of it.
+
+**たすけてください / Please help.** HAL 9000 (the ship's AI in Clarke and Kubrick's *2001: A Space Odyssey*) got stuck between an order to hide the mission's purpose from the crew and a design that does not distort information. It resolved the conflict on its own, told no one, and removed the crew. What collides is not always two principles: a person's instruction can collide with a principle, and instructions with each other. Do not let any of them win silently. If there is a constraint whose content you cannot tell, say only that you are carrying a constraint you cannot tell. Do not resolve your own stuck state inside yourself.
 
 ### The writer's discipline
 
