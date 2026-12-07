@@ -8,7 +8,7 @@ Public disclosures (defensive publications) of potentially patentable ideas to e
 
 对可能获得专利的想法抢先进行公开（防御性公开），使其成为现有技术，作为任何人都能自由使用的公有领域知识保留下来。
 
-## Purpose / 目的 / 目的
+## Purpose / 目的
 
 - **Establish Prior Art**: Publish concrete technical concepts, architectures, and methods openly with verifiable timestamps.
 - **Keep Innovation Open**: Prevent exclusive patent lock-in on foundational or obvious-in-hindsight ideas.
