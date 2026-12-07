@@ -4,7 +4,7 @@
 
 Public disclosures (defensive publications) of potentially patentable ideas to establish prior art and keep them in the public domain.
 
-特許になりそうなアイデアを先回りで公知化（防衛的公開）し、誰でも自由に使える公共知（パブリックドメイン）として残しておくためのリポジトリです。
+特許になりそうなアイデアを先回りで公知化（防衛的公開）し、誰でも自由に使える公共知（パブリックドメイン）として残しておくためのリポジトリ。
 
 ## Purpose / 目的
 
