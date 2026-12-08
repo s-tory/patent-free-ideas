@@ -1,5 +1,7 @@
 # Patent Free Ideas
 
+> 出さない特許 / Patent-free patents. / 无专利的专利
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702933.svg)](https://doi.org/10.5281/zenodo.24702933)
 
 特許になりそうなアイデアを先回りで公知化（防衛的公開）し、誰でも自由に使える公共知（パブリックドメイン）として残しておくためのリポジトリ。
